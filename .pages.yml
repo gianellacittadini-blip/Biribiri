@@ -1,0 +1,36 @@
+media:
+  input: imagenes
+  output: imagenes
+
+content:
+  - name: productos
+    label: Catálogo de BIRIBIRI
+    type: file
+    path: productos.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Identificador
+        type: string
+        required: true
+      - name: name
+        label: Nombre del producto
+        type: string
+        required: true
+      - name: price
+        label: Precio en pesos
+        type: number
+      - name: desc
+        label: Descripción
+        type: text
+      - name: tag
+        label: Etiqueta
+        type: string
+      - name: cats
+        label: Categorías
+        type: string
+        list: true
+      - name: image
+        label: Fotografía
+        type: image
