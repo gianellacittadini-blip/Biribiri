@@ -43,7 +43,7 @@ async function loadCatalog(){
     if(!response.ok) throw new Error('HTTP '+response.status);
     const products=await response.json();
     if(!Array.isArray(products)) throw new Error('Formato de catálogo inválido');
-    PRODUCTS=products;
+    PRODUCTS=products.filter(p => p.oculto !== true);
     catalogLoaded();
     renderProducts();
   } catch(error) {
