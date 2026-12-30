@@ -1,0 +1,126 @@
+[
+  {
+    "id": "freddie",
+    "name": "Figura Freddie",
+    "price": 28000,
+    "desc": "Con su micrófono de pie y pose de estadio.",
+    "tag": "DESTACADO",
+    "cats": [
+      "figuras",
+      "regalos",
+      "decoracion"
+    ],
+    "image": "imagenes/freddie.webp"
+  },
+  {
+    "id": "michael",
+    "name": "Figura Michael",
+    "price": 30000,
+    "desc": "Chaqueta militar con detalles dorados y mucho rulo.",
+    "tag": "DESTACADO",
+    "cats": [
+      "figuras",
+      "regalos"
+    ],
+    "image": "imagenes/michael.webp"
+  },
+  {
+    "id": "pinky",
+    "name": "Dúo Pinky y Cerebro",
+    "price": 32000,
+    "desc": "Los dos ratones, listos para conquistar tu estante.",
+    "tag": "",
+    "cats": [
+      "figuras",
+      "regalos",
+      "decoracion"
+    ],
+    "image": "imagenes/pinky.webp"
+  },
+  {
+    "id": "charmander",
+    "name": "Figura Charmander",
+    "price": 15000,
+    "desc": "Pequeño, naranja y con la cola encendida.",
+    "tag": "NOVEDAD",
+    "cats": [
+      "figuras",
+      "regalos"
+    ],
+    "image": "imagenes/charmander.webp"
+  },
+  {
+    "id": "pikachu",
+    "name": "Figura Pikachu",
+    "price": 18000,
+    "desc": "En posición de ataque, con cachetes rojos.",
+    "tag": "NOVEDAD",
+    "cats": [
+      "figuras",
+      "regalos"
+    ],
+    "image": "imagenes/pikachu.webp"
+  },
+  {
+    "id": "blanka",
+    "name": "Figura Blanka",
+    "price": 26000,
+    "desc": "Garras afuera y melena naranja.",
+    "tag": "",
+    "cats": [
+      "figuras",
+      "regalos"
+    ],
+    "image": "imagenes/blanka.webp"
+  },
+  {
+    "id": "cammy",
+    "name": "Figura Cammy",
+    "price": 26000,
+    "desc": "Estilo chibi, con boina roja y trenzas.",
+    "tag": "",
+    "cats": [
+      "figuras",
+      "regalos"
+    ],
+    "image": "imagenes/cammy.webp"
+  },
+  {
+    "id": "guile",
+    "name": "Figura Guile",
+    "price": 26000,
+    "desc": "Peine en mano y peinado impecable.",
+    "tag": "",
+    "cats": [
+      "figuras",
+      "regalos"
+    ],
+    "image": "imagenes/guile.webp"
+  },
+  {
+    "id": "victor",
+    "name": "Víctor · El cadáver de la novia",
+    "price": null,
+    "desc": "Una figura pintada a mano, inspirada en el inolvidable Víctor.",
+    "tag": "HECHO A MANO",
+    "cats": [
+      "figuras",
+      "regalos",
+      "decoracion"
+    ],
+    "image": "imagenes/victor.webp"
+  },
+  {
+    "id": "emily",
+    "name": "Emily · El cadáver de la novia",
+    "price": null,
+    "desc": "Una creación llena de detalles, con su vestido y su estilo tan especial.",
+    "tag": "HECHO A MANO",
+    "cats": [
+      "figuras",
+      "regalos",
+      "decoracion"
+    ],
+    "image": "imagenes/emily.webp"
+  }
+]

@@ -1,0 +1,13 @@
+BIRIBIRI — Fase 1, paso 4
+
+index.html: estructura.
+estilos.css: diseño.
+app.js: funcionamiento.
+productos.json: catálogo con rutas de fotos.
+imagenes/: fotografías optimizadas en WebP.
+
+Para probar el proyecto, usar un servidor local o hosting; abrir index.html directamente puede impedir la carga del JSON. La vista previa independiente se puede abrir con doble clic. No se publicaron cambios.
+
+Carrito persistente: guarda identificadores y cantidades en localStorage. La prueba móvil del paso 3 sigue pendiente.
+
+Paso 5: favicon y metadatos sociales. Al publicar, configurar URL absoluta HTTPS de compartir.jpg en og:image y twitter:image, og:url y canonical; probar vista previa real.
