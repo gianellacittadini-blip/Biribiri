@@ -116,5 +116,16 @@
       "decoracion"
     ],
     "image": "imagenes/emily.webp"
+  },
+  {
+    "id": "Gatitos",
+    "name": "Gatitos personalizados ",
+    "price": 25,
+    "desc": "Cada figura sale $25.000.\nEstos gatitos fueron un pedido especifico, se pueden personalizar.",
+    "tag": "PINTADO A MANO ",
+    "cats": [
+      "Regalos"
+    ],
+    "image": "imagenes/IMG_9666.jpeg"
   }
 ]
