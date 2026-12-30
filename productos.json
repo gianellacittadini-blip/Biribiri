@@ -29,7 +29,6 @@
     "name": "Dúo Pinky y Cerebro",
     "price": 32000,
     "desc": "Los dos ratones, listos para conquistar tu estante.",
-    "tag": "",
     "cats": [
       "figuras",
       "regalos",
@@ -66,7 +65,6 @@
     "name": "Figura Blanka",
     "price": 26000,
     "desc": "Garras afuera y melena naranja.",
-    "tag": "",
     "cats": [
       "figuras",
       "regalos"
@@ -78,7 +76,6 @@
     "name": "Figura Cammy",
     "price": 26000,
     "desc": "Estilo chibi, con boina roja y trenzas.",
-    "tag": "",
     "cats": [
       "figuras",
       "regalos"
@@ -90,7 +87,6 @@
     "name": "Figura Guile",
     "price": 26000,
     "desc": "Peine en mano y peinado impecable.",
-    "tag": "",
     "cats": [
       "figuras",
       "regalos"
@@ -100,9 +96,8 @@
   {
     "id": "victor",
     "name": "Víctor · El cadáver de la novia",
-    "price": null,
     "desc": "Una figura pintada a mano, inspirada en el inolvidable Víctor.",
-    "tag": "HECHO A MANO",
+    "tag": "PINTADO A MANO",
     "cats": [
       "figuras",
       "regalos",
@@ -113,9 +108,8 @@
   {
     "id": "emily",
     "name": "Emily · El cadáver de la novia",
-    "price": null,
     "desc": "Una creación llena de detalles, con su vestido y su estilo tan especial.",
-    "tag": "HECHO A MANO",
+    "tag": "PINTADO A MANO",
     "cats": [
       "figuras",
       "regalos",
