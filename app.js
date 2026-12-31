@@ -214,10 +214,10 @@ document.getElementById('cartContent').addEventListener('click', e => {
     ).join('\n');
 
     const message =
-      '¡¡HOLA, BIRIBIRI!!\n\n' +
-      'Este es mi pedido 💗\n\n' +
+      '¡¡HOLA, BIRIBIRI!!\n' +
+      'Este es mi pedido 💗\n' +
       lines +
-      '\n\n✨ TOTAL: ' + money(total) + ' ✨';
+      '\n✨ TOTAL: ' + money(total) + ' ✨';
 
     window.open(wa(message), '_blank', 'noopener');
   }
@@ -245,7 +245,7 @@ document.getElementById('customForm').addEventListener('submit', e => {
 
   if (story) {
     const message =
-      '🌸 Hola, Biribiri. Confío mi pedido personalizado a vos. Tiene una historia detrás y quiero contártela:\n\n' +
+      '🌸 Hola, Biribiri. Confío mi pedido personalizado a vos. Tiene una historia detrás y quiero contártela: ' +
       story +
       ' 🌸';
 
