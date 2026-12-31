@@ -243,9 +243,8 @@ document.getElementById('customForm').addEventListener('submit', e => {
 
   if (story) {
     const message =
-      '🌸 Hola, Biribiri. Confío mi pedido personalizado a vos. Tiene una historia detrás y quiero contártela: ' +
-      story +
-      ' 🌸';
+  'Hola, Biribiri. Confío mi pedido personalizado a vos. Tiene una historia detrás y quiero contártela:\n' +
+  story + ' 🌸';
 
     window.open(wa(message), '_blank', 'noopener');
   }
