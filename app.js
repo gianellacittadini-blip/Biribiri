@@ -212,13 +212,11 @@ document.getElementById('cartContent').addEventListener('click', e => {
     const lines = cart.map(p =>
       `• ${p.qty} ${p.name} — ${money(p.price * p.qty)}`
     ).join('\n');
-
     const message =
-      '¡¡HOLA, BIRIBIRI!!\n' +
-      'Este es mi pedido 💗\n' +
-      lines +
-      '\n✨ TOTAL: ' + money(total) + ' ✨';
-
+  '¡¡HOLA, BIRIBIRI!!\n' +
+  'Este es mi pedido 💗\n' +
+  lines +
+  '\n✨ TOTAL: ' + money(total) + ' ✨';
     window.open(wa(message), '_blank', 'noopener');
   }
 });
